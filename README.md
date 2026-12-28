@@ -12,7 +12,7 @@ A calm home screen for Google TV: one big picture of what you were last watching
 
 ## Will it work on my TV?
 
-It has been used on **one TV**, a Hisense Google TV on Android 12, and tested on Google's Android 14 TV emulator with made-up shows. It needs Android 12 or newer and a TV whose own home screen is Google TV (`com.google.android.apps.tv.launcherx`). On anything else, expect to change `HomeWatch.java`.
+It has been used on **one TV**, a Google TV on Android 12, and tested on Google's Android 14 TV emulator with made-up shows. It needs Android 12 or newer and a TV whose own home screen is Google TV (`com.google.android.apps.tv.launcherx`). On anything else, expect to change `HomeWatch.java`.
 
 Shows appear only for apps that report what you watch to the TV's own *Continue watching* list. Some never do. For those it shows the row the app publishes for home screens, if it has one.
 
