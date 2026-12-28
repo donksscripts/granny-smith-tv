@@ -423,11 +423,11 @@ public class MainActivity extends Activity {
             Intent i = Intent.parseUri(s.link, Intent.URI_INTENT_SCHEME);
             // Only ever the app the show belongs to, and never handing on access to anything.
             if (i.getComponent() != null && !s.pkg.equals(i.getComponent().getPackageName())) i.setComponent(null);
-            i.setPackage(s.pkg); i.setSelector(null); i.setClipData(null);
+            i.setSelector(null); i.setPackage(s.pkg); i.setClipData(null);      // the selector first: setPackage refuses while there is one
             i.removeFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION | Intent.FLAG_GRANT_WRITE_URI_PERMISSION
                     | Intent.FLAG_GRANT_PERSISTABLE_URI_PERMISSION | Intent.FLAG_GRANT_PREFIX_URI_PERMISSION);
             if (go(i)) return;
-        } catch (java.net.URISyntaxException ignored) {}
+        } catch (java.net.URISyntaxException | RuntimeException e) { android.util.Log.w("grannysmithtv", "bad link: " + e); }     // another app wrote it, so it can be anything
         openApp(s.pkg);
     }
     private void openApp(String pkg) {
@@ -435,6 +435,6 @@ public class MainActivity extends Activity {
     }
     private boolean go(Intent i) {
         try { startActivity(i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)); return true; }
-        catch (ActivityNotFoundException | SecurityException e) { android.util.Log.w("grannysmithtv", "could not open: " + e); return false; }
+        catch (RuntimeException e) { android.util.Log.w("grannysmithtv", "could not open: " + e); return false; }
     }
 }
