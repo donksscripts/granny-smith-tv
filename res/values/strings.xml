@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Granny Smith TV</string>
+    <string name="watch_name">Granny Smith TV: Home button</string>
+    <string name="watch_desc">Opens Granny Smith TV when the TV\'s own home screen appears. It only sees which screen opened, never what is on it.</string>
+    <style name="Home" parent="android:Theme.Material.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:defaultFocusHighlightEnabled">false</item>
+    </style>
+    <string name="stan_name">Granny Smith TV: Stan shows</string>
+    <string name="stan_desc">Reads the name of the show on Stan\'s own pages, so it can appear in Recently watched. It does not read any other app.</string>
+</resources>

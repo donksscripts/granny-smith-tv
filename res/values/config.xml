@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Yours to change. Package names; anything not installed is skipped. -->
+<resources>
+    <!-- These apps come first, in this order. The first five sit in the dock. The rest follow by name. -->
+    <string-array name="first_apps">
+        <item>com.netflix.ninja</item>
+        <item>com.disney.disneyplus</item>
+        <item>com.amazon.amazonvideo.livingroom</item>
+        <item>com.apple.atve.androidtv.appletv</item>
+        <item>com.google.android.youtube.tv</item>
+        <item>com.spotify.tv.android</item>
+    </string-array>
+    <!-- These apps print the show's name in their pictures. They are shown whole at the top right instead of filling the screen. -->
+    <string-array name="name_in_picture">
+        <item>com.netflix.ninja</item>
+        <item>com.disney.disneyplus</item>
+        <item>com.amazon.amazonvideo.livingroom</item>
+    </string-array>
+</resources>

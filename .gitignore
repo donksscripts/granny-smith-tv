@@ -1,0 +1,6 @@
+key.p12
+key.pass
+out/
+*.apk
+*.idsig
+.DS_Store
