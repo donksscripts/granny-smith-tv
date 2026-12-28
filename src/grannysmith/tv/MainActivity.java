@@ -17,7 +17,7 @@ import java.util.*;
 public class MainActivity extends Activity {
     static final int COLS = 5, TOP = 0, SHOWS = 1, APPS = 2;
     static final float REST = 0.92f;
-    static final Intent INPUTS = new Intent().setClassName("com.vt.tv.input", "com.vt.tv.input.view.activity.MainActivity");
+    static final Intent INPUTS = new Intent("com.android.tv.action.VIEW_INPUTS");
 
     static final class App { String pkg, name; ComponentName open; Bitmap art; }
 
@@ -129,7 +129,7 @@ public class MainActivity extends Activity {
         clock.setFormat12Hour("h:mm a"); clock.setFormat24Hour("HH:mm");
         style(clock, 15, 0xE6FFFFFF, "sans-serif-medium"); 
         place(page, clock, 48, 24, 120, 24);      // on the left: pictures carry their badges top right
-        // Out of sight until you go up to them. The inputs screen is this maker's own, so the button is only there with it.
+        // Out of sight until you go up to them. Not every TV lets another app open its inputs screen, so the button is only there when this one does.
         boolean inputs = getPackageManager().resolveActivity(INPUTS, 0) != null;
         for (String n : inputs ? new String[]{"Inputs", "Settings"} : new String[]{"Settings"}) {
             Tile t = new Tile(this, dp(14), dp(13)); t.label = n; t.setAlpha(0f); top.add(t);

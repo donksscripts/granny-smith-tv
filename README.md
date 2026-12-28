@@ -73,7 +73,7 @@ That stores the show, finds a picture and puts it on the screen. If the app star
 ## Known limits
 
 - The TV's own home screen can flash up for a moment, since it stays switched on for the Google Assistant.
-- The Inputs button only appears on TVs with the same maker's inputs screen as ours.
+- The Inputs button only appears on TVs that let other apps open their inputs screen.
 
 ## Licence
 
