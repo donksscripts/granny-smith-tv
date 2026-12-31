@@ -1,8 +1,17 @@
-![Granny Smith TV](res/drawable-xhdpi/banner.png)
-
 # Granny Smith TV
 
-A calm home screen for Google TV: one big picture of what you were last watching, and your apps underneath. No adverts, no promoted rows.
+**Turn on the TV and carry on watching.** A calm home screen for Google TV: one big picture of what you were last watching, and your apps underneath. No adverts, no promoted rows.
+
+![The home screen: a full-screen picture of the film you were last watching, a Resume button, and two rows of apps](docs/home.jpg)
+
+| | |
+|---|---|
+| ![Cosmos Laundromat filling the screen](docs/shows.jpg) | ![Caminandes filling the screen](docs/shows-2.jpg) |
+| **Left and right go through what you were watching.** | **OK picks up where you stopped.** |
+| ![Paramount+ selected, with Big Buck Bunny behind it](docs/follows-the-app.jpg) | ![The app grid scrolled down, with the film still on top](docs/all-apps.jpg) |
+| **Move to an app and see what you were watching there.** | **Scroll the apps and your show stays put.** |
+
+<sub>Real screenshots of the app on Google's Android 14 TV emulator. The app tiles are examples, and the films are free ones ([credits](#picture-credits)) standing in for whatever you were watching; they may not be on the services shown. App names and logos belong to their owners. This project is not connected with, or endorsed by, any of them.</sub>
 
 - **Your shows first.** It opens on the last thing you watched. OK resumes it, left and right go through the rest.
 - **It follows the app you are on.** Move to an app and the picture changes to what you were watching there.
@@ -77,4 +86,13 @@ That stores the show, finds a picture and puts it on the screen. If the app star
 
 ## Licence
 
-MIT, see `LICENSE`. The code is original. App names, logos and show pictures belong to their owners and are loaded from the TV and its apps; none are included here. The lettering in the banner is set in [Outfit](https://github.com/Outfitio/Outfit-Fonts) (SIL Open Font License). Series data and pictures for the Stan reader come from [TVmaze](https://www.tvmaze.com) (CC BY-SA), film pictures from Wikipedia. This project is not connected with any of them.
+MIT, see `LICENSE`. The code is original. App names, logos and show pictures belong to their owners. The app loads them from the TV and its apps and includes none itself; the screenshots in `docs/` show some as examples. The lettering in the app's icon is set in [Outfit](https://github.com/Outfitio/Outfit-Fonts) (SIL Open Font License). Series data and pictures for the Stan reader come from [TVmaze](https://www.tvmaze.com) (CC BY-SA), film pictures from Wikipedia. This project is not connected with any of them.
+
+### Picture credits
+
+The screenshots in `docs/` show pictures from these films, cropped and darkened by the app. They keep their own licences, and neither they nor the app logos are covered by the MIT licence.
+
+- [Spring](https://commons.wikimedia.org/wiki/File:Blender_Open_Movie_-_Spring_(2019).png), © Blender Foundation, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- [Cosmos Laundromat](https://commons.wikimedia.org/wiki/File:Tornado_deevad_01.jpg), © Blender Foundation, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- [Caminandes: Gran Dillama](https://commons.wikimedia.org/wiki/File:Caminandes_gran_dillama.png), Francesco Siddi and Pablo Vazquez, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- [Big Buck Bunny](https://commons.wikimedia.org/wiki/File:Big_Buck_Bunny_thumbnail_vlc.png), © Blender Foundation, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
